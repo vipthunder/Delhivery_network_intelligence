@@ -273,10 +273,3 @@ Business Analysis  →  SLA quantification, revenue impact estimation,
 
 This project is licensed under the MIT License.
 
----
-
-<p align="center">
-<i>Built as part of a data science consulting engagement analyzing Delhivery's logistics network.</i>
-<br><br>
-<i>"The best model is not the most accurate one — it's the most useful one in context."</i>
-</p>
